@@ -1,0 +1,39 @@
+{
+  "name": "@ims/platform",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 3001 --turbo",
+    "build": "next build",
+    "start": "next start --port 3001",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@clerk/nextjs": "^5",
+    "@hookform/resolvers": "^3",
+    "@ims/db": "workspace:*",
+    "@ims/ui": "workspace:*",
+    "@ims/validators": "workspace:*",
+    "@tanstack/react-query": "^5",
+    "@trpc/client": "^11",
+    "@trpc/next": "^11",
+    "@trpc/react-query": "^11",
+    "@trpc/server": "^11",
+    "date-fns": "^3",
+    "next": "^14",
+    "react": "^18",
+    "react-dom": "^18",
+    "react-hook-form": "^7",
+    "recharts": "^2",
+    "superjson": "^2",
+    "zod": "^3"
+  },
+  "devDependencies": {
+    "@ims/config": "workspace:*",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "typescript": "^5"
+  }
+}

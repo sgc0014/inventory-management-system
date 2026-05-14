@@ -1,0 +1,19 @@
+{
+  "name": "@ims/emails",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@react-email/components": "^0.0.22",
+    "react": "^18",
+    "resend": "^3"
+  },
+  "devDependencies": {
+    "@ims/config": "workspace:*",
+    "@types/react": "^18",
+    "typescript": "^5"
+  }
+}
